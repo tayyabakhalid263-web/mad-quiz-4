@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BackupApp</string>
+    <string name="hint_notes">Write your notes here</string>
+    <string name="btn_backup">Back up now</string>
+    <string name="btn_daily">Start daily backup</string>
+    <string name="state_default">Status: nothing has run yet</string>
+</resources>
